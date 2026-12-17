@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "realwaves",
+  "version": "1.0.0",
+  "name": "JCM Real Waves",
+  "environment": "client",
+  "entrypoints": { "client": ["jcm.realwaves.Waves"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.4", "fabric-api": "*" }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "realboats",
+  "version": "1.0.0",
+  "name": "JCM Real Boats",
+  "environment": "*",
+  "mixins": ["realboats.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.4" }
+}
